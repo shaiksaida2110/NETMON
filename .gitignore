@@ -1,0 +1,24 @@
+# Python virtual environments
+virenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated application data
+packet-data/
+analysis-reports/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
