@@ -230,3 +230,15 @@ The application source code is the student's own Assessment 1 work. The stricter
 NETMON is an academic software development project demonstrating network traffic monitoring, packet analysis, suspicious activity detection, authentication and reporting through CLI and GUI interfaces.
 
 Further development and improvements may be made as part of the project lifecycle.
+
+## 13. Development Workflow
+
+NETMON uses Git and GitHub for version control and project development.
+
+The development workflow includes:
+
+- Creating feature branches for individual improvements.
+- Committing changes with descriptive messages.
+- Pushing feature branches to GitHub.
+- Reviewing changes through pull requests.
+- Merging approved changes into the main branch.
